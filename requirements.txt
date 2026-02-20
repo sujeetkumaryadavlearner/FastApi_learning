@@ -1,0 +1,26 @@
+# Core
+fastapi>=0.95.0
+uvicorn[standard]>=0.20.0
+
+# Environment
+python-dotenv>=0.21.0
+
+# File uploads / static files
+aiofiles>=23.0.0
+python-multipart>=0.0.6
+
+# Templates
+jinja2>=3.1.0
+
+# Security
+passlib[bcrypt]>=1.7.0
+
+# Database (optional)
+sqlalchemy>=1.4
+databases[sqlite]>=0.6.0
+alembic>=1.10.0
+
+# Testing / HTTP client
+httpx>=0.24.0
+pytest>=7.3.0
+pytest-asyncio>=0.21.0
